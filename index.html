@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>  
+<body class="flex flex-col items-center justify-evenly min-h screen">
+    
+    
+    <!-- Main Section -->
+    <main class="py-[16px] p-10 rounded-3xl">
+        <!-- Header Section -->
+        <header>
+            <h1 class="text-4xl font-bold">To-Do List</h1>
+        </header>
+    <!-- To do input section -->
+     <section id="form-input-section">
+        <form class="gap-7 ">
+            <input type="text" id="todo-input" placeholder="Add new to do..." required class="border-b black">
+            <input type="date" id="todo-date-input" placeholder="Add the date" required class="">
+            <button type="submit" id="add-todo-button"><i class="fa-solid fa-plus"></i></button>
+        </form>
+     </section>
+
+     <!-- To do filter section -->
+     <section>
+        <div class="action">
+            <div class="filter">
+                <label for="filter">Filter:</label>
+                <select id="filter" name="filter">
+                <option value="all-tasks">All Tasks</option>
+                <option value="completed">Completed</option>
+                <option value="incomplete">Incomplete</option>
+                <option value="progress">Progress</option>
+                </select>
+            </div>
+            <button type="submit" id="delete-all" >Delete All Tasks</button>
+        </div>
+     </section>
+
+    <!-- To do list -->
+    <section>
+        <div class="todo-list">
+            <h2 class="text-2xl font-bold">All Tasks</h2>
+            <table>
+                <colgroup>
+                    <col style="width: 50%"> 
+                    <col style="width: 25%">
+                    <col style="width: 25%">
+                </colgroup>
+                <tr>
+                    <th>Tasks</th>
+                    <th>Due Date</th>
+                    <th>Progress</th>
+                </tr>
+            </table>
+            <p class="task-list">No task available.</p>
+        </div>
+        <template id="task-template">
+        <div class="single-task">
+        <div class="task-text">
+            <div class="title"></div>
+            <div class="actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Hapus</button>
+            </div>
+        </div>
+        <div class="task-date"></div>
+        <div class="task-status">
+            <select>
+            <option value="incomplete">To-do</option>
+            <option value="progress">On progress</option>
+            <option value="completed">Done</option>
+            </select>
+        </div>
+        </div>
+    </template>
+    </section>
+
+    </main>
+
+    <!-- Footer Section -->
+
+    <!-- Javascript External -->
+    <script src="js/script.js"></script>
+</body>
+</html>

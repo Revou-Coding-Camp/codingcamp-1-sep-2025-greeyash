@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(210, 232, 252);
+}
+
+main{
+    background-color: whitesmoke ;
+    padding: 2pc;
+}
+
+form{
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#todo-input{
+    border-bottom: 1px solid black;
+    padding: 5px;
+    font-size: 18px;
+}
+
+#todo-date-input{
+    border-bottom: 1px solid black;
+    padding: 5x;
+    font-size: 18px;
+
+}
+
+.todo-list{
+    margin: 10px;
+    padding: 5px;
+}
+
+.action{
+    display: flex;
+    justify-content: space-between;
+}
+
+.filter{
+    padding: 3px;
+    border-bottom: 1px solid black;
+    font-weight: 500;
+}
+
+#delete-all{
+    background-color: white;
+    border-radius: 1px;
+    border: 1px solid black;
+    font-weight: 500;
+    padding: 3px;
+}
+
+#delete-all:hover{
+    background-color: rgb(206, 3, 3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 5px;
+}
+
+th, td {
+    padding: 5px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+
+.single-task {
+        animation: slideIn 0.3s ease-out;
+    }
+    
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+.single-task:hover {
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transform: translateY(-1px);
+        transition: all 0.2s ease;
+}
+
+.single-task {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    background-color: #fffefe;
+}
+
+.task-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+}
+
+.edit-btn, .delete-btn {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background-color: #3b82f6;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+}
+
+.incomplete{
+    background: #ef4444 !important;
+}
+
+.progress{
+    background: yellow;
+}
+
+.completed{
+    background: green;
+}
